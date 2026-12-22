@@ -1,0 +1,120 @@
+<svg width="800" height="900" viewBox="0 0 800 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Lighting Gradients -->
+    <radialGradient id="courtAtmosphere" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#233A30" stop-opacity="0.35"/>
+      <stop offset="60%" stop-color="#14211B" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#0E1412" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="bodyGrad" x1="400" y1="200" x2="480" y2="650" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2D3330"/>
+      <stop offset="40%" stop-color="#1E2321"/>
+      <stop offset="100%" stop-color="#121614"/>
+    </linearGradient>
+
+    <linearGradient id="jerseyGrad" x1="380" y1="280" x2="480" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAFBF9"/>
+      <stop offset="60%" stop-color="#E5E8E2"/>
+      <stop offset="100%" stop-color="#C5CAC0"/>
+    </linearGradient>
+
+    <linearGradient id="rimLight" x1="300" y1="150" x2="520" y2="550" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8CE8BA" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#4E9979" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#1E3A2F" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="racketShaftGrad" x1="480" y1="220" x2="620" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E2220"/>
+      <stop offset="40%" stop-color="#4E5551"/>
+      <stop offset="70%" stop-color="#1E2220"/>
+      <stop offset="100%" stop-color="#7B8580"/>
+    </linearGradient>
+
+    <linearGradient id="courtGlow" x1="200" y1="750" x2="600" y2="850" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E3A2F" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#101F19" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Ambient Court Background Glow -->
+  <circle cx="450" cy="380" r="380" fill="url(#courtAtmosphere)"/>
+
+  <!-- Minimalist Court Grid Lines in background perspective -->
+  <g opacity="0.18" stroke="#3D5A4E" stroke-width="1.5">
+    <line x1="80" y1="780" x2="720" y2="780"/>
+    <line x1="160" y1="840" x2="640" y2="840"/>
+    <line x1="80" y1="780" x2="220" y2="880"/>
+    <line x1="720" y1="780" x2="580" y2="880"/>
+    <line x1="400" y1="780" x2="400" y2="880"/>
+  </g>
+
+  <!-- Player Shadow on Ground -->
+  <ellipse cx="440" cy="810" rx="140" ry="24" fill="#090E0C" opacity="0.3" filter="blur(10px)"/>
+
+  <!-- Badminton Jumping Smash Athlete (Dynamic Silhouette & Tone) -->
+  <g id="athlete">
+    <!-- Motion dynamic blur / kinetic swing arcs -->
+    <path d="M520 280 C600 240 680 160 670 90" stroke="url(#rimLight)" stroke-width="2.5" stroke-linecap="round" opacity="0.75" stroke-dasharray="8 6"/>
+    <path d="M540 320 C640 270 710 180 690 80" stroke="#8CE8BA" stroke-width="1.2" stroke-linecap="round" opacity="0.4"/>
+
+    <!-- Left Leg (tucked back in jump) -->
+    <path d="M430 460 C420 520 400 580 370 630 C360 645 350 670 330 680 L350 690 C380 670 395 640 415 590 C440 530 450 480 445 460 Z" fill="url(#bodyGrad)"/>
+
+    <!-- Right Leg (extended forward for balance) -->
+    <path d="M460 460 C480 530 510 600 540 660 C550 680 560 710 575 730 L595 720 C575 690 555 650 530 580 C505 520 485 470 475 460 Z" fill="url(#bodyGrad)"/>
+
+    <!-- Athletic Shoes with forest-green & off-white accent -->
+    <path d="M330 680 L310 700 C305 708 315 715 325 710 L350 690 Z" fill="#E8EAE6"/>
+    <path d="M575 730 L600 750 C610 758 620 750 615 740 L595 720 Z" fill="#E8EAE6"/>
+
+    <!-- Shorts / Athletic Gear -->
+    <path d="M410 420 C405 450 415 480 435 485 C450 490 460 475 470 475 C480 475 490 490 505 485 C520 475 525 450 520 420 Z" fill="#1C211F"/>
+
+    <!-- Torso / Jersey (Premium Off-White with Dynamic Shadow) -->
+    <path d="M400 300 C395 350 405 400 415 430 C440 440 480 440 515 425 C520 390 525 340 515 295 C480 280 440 280 400 300 Z" fill="url(#jerseyGrad)"/>
+
+    <!-- Left Arm (Non-racket arm pointing up/counter-balancing jump) -->
+    <path d="M405 310 C370 290 330 270 300 240 C285 225 270 210 260 190 L245 200 C260 225 280 245 300 265 C330 295 375 325 400 335 Z" fill="url(#bodyGrad)"/>
+    <!-- Left Hand Palm -->
+    <path d="M260 190 C255 175 245 165 240 160 C238 165 242 180 245 200 Z" fill="#D0D5CE"/>
+
+    <!-- Head & Neck -->
+    <path d="M450 285 L460 250 C455 240 460 215 475 210 C490 205 505 215 510 230 C515 245 505 260 490 265 L485 285 Z" fill="url(#bodyGrad)"/>
+    <!-- Athlete Hair Silhouette -->
+    <path d="M470 215 C475 200 495 198 505 205 C512 210 515 220 512 230 C505 220 485 218 470 215 Z" fill="#0F1110"/>
+
+    <!-- Right Arm (Drawing back and whipping forward into smash) -->
+    <path d="M510 295 C540 280 570 250 595 210 C610 185 625 155 635 125 L615 120 C605 145 590 175 575 200 C550 235 525 260 500 275 Z" fill="url(#bodyGrad)"/>
+
+    <!-- Right Hand Grip on Racket -->
+    <path d="M635 125 C640 115 645 105 650 95 L635 90 C630 100 622 110 615 120 Z" fill="#D0D5CE"/>
+
+    <!-- Pro Badminton Racket -->
+    <!-- Handle -->
+    <line x1="630" y1="120" x2="655" y2="85" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/>
+    <line x1="630" y1="120" x2="655" y2="85" stroke="#1E3A2F" stroke-width="6" stroke-linecap="round"/>
+
+    <!-- Shaft -->
+    <line x1="655" y1="85" x2="705" y2="15" stroke="url(#racketShaftGrad)" stroke-width="3.5" stroke-linecap="round"/>
+
+    <!-- Isometric Frame Head -->
+    <ellipse cx="735" cy="-25" rx="42" ry="58" transform="rotate(35 735 -25)" stroke="#3D5A4E" stroke-width="3.5" fill="none"/>
+    <ellipse cx="735" cy="-25" rx="40" ry="56" transform="rotate(35 735 -25)" stroke="#8CE8BA" stroke-width="1.2" fill="none" opacity="0.6"/>
+
+    <!-- High-Tension String Mesh Matrix -->
+    <g opacity="0.3" stroke="#FFFFFF" stroke-width="0.8">
+      <line x1="715" y1="-70" x2="755" y2="20"/>
+      <line x1="700" y1="-55" x2="740" y2="35"/>
+      <line x1="730" y1="-80" x2="770" y2="10"/>
+      <line x1="695" y1="-20" x2="775" y2="-30"/>
+      <line x1="705" y1="0" x2="765" y2="-50"/>
+      <line x1="710" y1="-40" x2="760" y2="-10"/>
+    </g>
+
+    <!-- Impact Energy Flare on Strings -->
+    <circle cx="730" cy="-20" r="14" fill="#FFFFFF" opacity="0.75" filter="blur(4px)"/>
+    <circle cx="730" cy="-20" r="4" fill="#FFFFFF"/>
+  </g>
+</svg>
